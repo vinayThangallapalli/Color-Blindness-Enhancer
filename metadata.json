@@ -1,0 +1,8 @@
+{
+  "name": "Color Blindness Enhancer",
+  "description": "A powerful tool for color vision enhancement, featuring real-time video correction, image processing, and vision testing.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
